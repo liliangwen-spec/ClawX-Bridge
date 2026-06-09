@@ -1,0 +1,4 @@
+liteflow:
+  rule-source: config/flow.xml
+  enable: true
+  print-execution-log: true

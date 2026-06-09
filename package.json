@@ -1,0 +1,16 @@
+{
+  "name": "clawx-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual canvas orchestration: HTTP/RPC → MCP/CLI with auth and data desensitization",
+  "scripts": {
+    "dev": "pnpm --filter clawx-bridge-ui dev",
+    "build:ui": "pnpm --filter clawx-bridge-ui build",
+    "build:server": "cd clawx-bridge-server && mvn -q -DskipTests package",
+    "build": "pnpm run build:ui && pnpm run build:server"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.33.3"
+}

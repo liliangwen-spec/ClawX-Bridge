@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: clawx-bridge
+  config:
+    import: optional:classpath:application-core.yml
+
+logging:
+  level:
+    com.clawx.bridge: INFO
+    com.yomahub.liteflow: INFO
